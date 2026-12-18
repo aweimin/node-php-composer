@@ -7,4 +7,5 @@ logs
 lib/
 dist/
 ___tests__/
+__test__/tmp-*/
 .workbuddy/
