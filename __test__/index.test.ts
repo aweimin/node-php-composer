@@ -7,7 +7,7 @@ const repoRoot = resolve(__dirname, '..');
 describe('version()', () => {
 	it('默认导出是一个函数，返回内置 Composer 版本', () => {
 		expect(typeof version).toBe('function');
-		expect(version()).toBe('2.11.3');
+		expect(version()).toBe('2.11.4');
 	});
 
 	it('返回稳定的语义化版本字符串', () => {

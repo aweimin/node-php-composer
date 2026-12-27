@@ -9,7 +9,7 @@
 
 ## 特性
 
-- 内置 Composer 2.11.3，安装即用，无需联网下载 Composer 本体
+- 内置 Composer 2.11.4，安装即用，无需联网下载 Composer 本体
 - 参数与 stdio 原样透传，支持交互式命令
 - 支持通过 `PHP_BINARY` 指定 PHP 可执行文件，兼容 Windows 的 `php.cmd` shim
 - 同时提供 ESM / CommonJS 入口与 TypeScript 类型声明
@@ -89,13 +89,13 @@ php-composer install
 ```js
 // ESM
 import version from 'php-composer';
-console.log(version()); // 2.11.3
+console.log(version()); // 2.11.4
 ```
 
 ```js
 // CommonJS
 const version = require('php-composer');
-console.log(version()); // 2.11.3
+console.log(version()); // 2.11.4
 ```
 
 ## 故障排查
@@ -107,7 +107,7 @@ console.log(version()); // 2.11.3
 ## 版本说明
 
 - npm 包版本：见 [npm 页面](https://www.npmjs.com/package/php-composer) 或项目 `package.json`
-- 内置 Composer：**2.11.3**（2026-11-24 发布，[更新日志](https://getcomposer.org/changelog/2.11.3)）
+- 内置 Composer：**2.11.4**（2026-12-09 发布，[更新日志](https://getcomposer.org/changelog/2.11.4)）
 - Composer 官方下载地址：<https://getcomposer.org/download/>
 
 ## 发布（维护者）
